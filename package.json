@@ -1,0 +1,43 @@
+{
+  "name": "electron.jsapp",
+  "version": "1.0.0",
+  "description": "Template to develop apps in electron.js",
+  "main": "index.js",
+  "scripts": {
+    "start": "electron-forge start",
+    "test": "test",
+    "package": "electron-forge package",
+    "make": "electron-forge make"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ankit123618/Electron.jsApp.git"
+  },
+  "keywords": [
+    "electron",
+    "app",
+    "cross-platform",
+    "app"
+  ],
+  "author": "Ankit Sharma",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/ankit123618/Electron.jsApp/issues"
+  },
+  "homepage": "https://github.com/ankit123618/Electron.jsApp#readme",
+  "devDependencies": {
+    "@electron-forge/cli": "^7.11.1",
+    
+    "@electron-forge/maker-flatpak": "^7.11.1",
+    
+    "@electron-forge/maker-squirrel": "^7.11.1",
+    "@electron-forge/maker-zip": "^7.11.1",
+    "@electron-forge/plugin-auto-unpack-natives": "^7.11.1",
+    "@electron-forge/plugin-fuses": "^7.11.1",
+    "@electron/fuses": "^1.8.0",
+    "electron": "41.1.0"
+  },
+  "dependencies": {
+    "electron-squirrel-startup": "^1.0.1"
+  }
+}
